@@ -1,0 +1,28 @@
+{
+  "demand_dataset": "Bike Sharing, Hadi Fanaee-T, UCI (2013), CC BY 4.0",
+  "demand_doi": "https://doi.org/10.24432/C5W894",
+  "weather_dataset": "NOAA GHCN-Daily",
+  "station": "USW00013743",
+  "date_start": "2011-01-01",
+  "date_end": "2012-12-31",
+  "observed_hours": 17379,
+  "grid_hours": 17544,
+  "missing_hours": 165,
+  "weather_days": 731,
+  "sources": {
+    "demand": {
+      "url": "https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip",
+      "last_modified": null,
+      "etag": null,
+      "bytes": 279992,
+      "sha256": "b70182d0d0508e9abbb79306ce5c0cec34869000f8220175ac83d11dbe845401"
+    },
+    "weather": {
+      "url": "https://noaa-ghcn-pds.s3.amazonaws.com/csv/by_station/USW00013743.csv",
+      "last_modified": "Sun, 09 Feb 2025 07:52:46 GMT",
+      "etag": "\"3eff15a99e994e22ff8673dff55463a3-3\"",
+      "bytes": 15493176,
+      "sha256": "6b3a66da12156a127073aaf6567a81944fe574ef8d8b1bbfcfd6009961062e59"
+    }
+  }
+}

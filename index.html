@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0e2237">
+  <meta name="description" content="Laboratório de previsão horária de demanda do Capital Bikeshare.">
+  <title>Mobility ML · Demanda horária</title>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a href="#previsoes" class="brand" aria-label="Mobility ML, previsões">
+      <span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span><strong>Mobility ML</strong><small>Laboratório de demanda</small></span>
+    </a>
+    <nav class="menu" aria-label="Navegação principal">
+      <a href="#previsoes" data-page="previsoes"><span class="menu-icon" aria-hidden="true">▥</span> Previsões</a>
+      <a href="#avaliacao" data-page="avaliacao"><span class="menu-icon" aria-hidden="true">▤</span> Avaliação</a>
+      <a href="#monitoramento" data-page="monitoramento"><span class="menu-icon" aria-hidden="true">◷</span> Monitoramento</a>
+      <a href="#integracoes" data-page="integracoes"><span class="menu-icon" aria-hidden="true">◈</span> Integrações</a>
+    </nav>
+    <div class="sidebar-bottom">
+      <span>Versão do modelo</span><code id="version">Carregando…</code>
+      <a href="/docs" target="_blank" rel="noopener noreferrer">Documentação da API</a>
+    </div>
+  </aside>
+  <div class="frame">
+    <header class="topbar">
+      <div><span class="top-model">CAPITAL BIKESHARE</span><span class="top-divider" aria-hidden="true">/</span><span id="page-label">Previsões</span></div>
+      <span id="system-status" class="system-status" role="status"><i></i> Iniciando laboratório</span>
+    </header>
+    <main id="main" tabindex="-1" aria-busy="true">
+      <p class="loading" role="status">Carregando o modelo e a avaliação…</p>
+    </main>
+    <div class="notice" id="notice" role="status" hidden></div>
+  </div>
+</body>
+</html>

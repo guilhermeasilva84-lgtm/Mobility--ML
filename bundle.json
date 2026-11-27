@@ -1,0 +1,38 @@
+{
+  "version": "hgb-cfb418dd15c1",
+  "sha256": "40be56c2952db2cd9d9a0deb527f1505e306d12dd89e3c132f473da088dcbd69",
+  "estimator_file": "estimator.joblib",
+  "features": [
+    "hour",
+    "hour_sin",
+    "hour_cos",
+    "weekday",
+    "weekend",
+    "holiday",
+    "year_sin",
+    "year_cos",
+    "lag_24",
+    "lag_48",
+    "lag_72",
+    "lag_168",
+    "same_hour_3d",
+    "same_hour_7d",
+    "last_hour",
+    "mean_3h",
+    "mean_24h",
+    "mean_72h",
+    "mean_168h",
+    "peak_24h",
+    "available_24h"
+  ],
+  "uses_weather": false,
+  "quantiles": [
+    3.0822070014844885,
+    10.691732899807919,
+    17.057855378315494,
+    10.666987174671927
+  ],
+  "nominal_coverage": 0.9,
+  "sklearn": "1.8.0",
+  "variant": "HGB · 31 folhas"
+}
